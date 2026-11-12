@@ -12,14 +12,15 @@ public class Main {
 		studenten[5] = new Student("Mosler", "Christof", "WINF", 47);
 		
 		for(Student s : studenten) {
-			System.out.println(s);
+			Student.format(s);
 		}
 		System.out.println();
+
 		System.out.println("Sortiert nach Nachnamen:");
 		Arrays.sort(studenten);
 		
 		for(Student s : studenten) {
-			System.out.println(s);
+			Student.format(s);
 		}
 	}
 }
