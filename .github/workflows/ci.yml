@@ -28,9 +28,3 @@ jobs:
       - name: Build and test with Maven
         run: mvn clean package
 
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: demo-ci-jar
-          path: demo-ci/target/*.jar
-          if-no-files-found: warn
