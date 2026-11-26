@@ -23,6 +23,7 @@ jobs:
 
       - name: Build and test with Maven
         run: mvn --batch-mode --update-snapshots verify
+        working-directory: demo-ci
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
