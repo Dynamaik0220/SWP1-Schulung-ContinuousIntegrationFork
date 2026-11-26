@@ -22,12 +22,12 @@ jobs:
           cache: maven
 
       - name: Build and test with Maven
-        run: mvn --batch-mode --update-snapshots verify
         working-directory: demo-ci
+        run: mvn --batch-mode --update-snapshots verify
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
           name: demo-ci-jar
-          path: target/*.jar
+          path: demo-ci/target/*.jar
           if-no-files-found: warn
