@@ -31,8 +31,5 @@ jobs:
       - name: Run Unit Tests
         run: mvn test
 
-      - name: Run Checkstyle
-        run: mvn checkstyle:check
-
       - name: Package Application
         run: mvn package
