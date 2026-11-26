@@ -1,3 +1,4 @@
+package com.swp.ci.schulung;
 
 
 public class Student implements Comparable<Student> {
