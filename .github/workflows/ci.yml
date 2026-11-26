@@ -4,9 +4,11 @@ on:
   push:
     branches: 
       -main
+      -develop
   pull_request:
     branches: 
       -main
+      -develop
 
 jobs:
   build:
@@ -24,8 +26,7 @@ jobs:
           cache: maven
 
       - name: Build and test with Maven
-        working-directory: demo-ci
-        run: mvn --batch-mode --update-snapshots verify
+        run: mvn clean package
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
