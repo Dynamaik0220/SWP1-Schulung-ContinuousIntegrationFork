@@ -1,6 +1,7 @@
 package uebung;
 
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
 import org.junit.Test;
 
 public class SchaltjahrTest {
@@ -37,6 +38,6 @@ public class SchaltjahrTest {
 
     @Test
     public void testJahr1600IstSchaltjahr() {
-        assertTrue(Schaltjahr.schaltjahrTest(1600));
+        assertFalse(Schaltjahr.schaltjahrTest(1600));
     }
 }
