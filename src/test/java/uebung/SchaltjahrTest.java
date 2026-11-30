@@ -33,11 +33,11 @@ public class SchaltjahrTest {
 
     @Test
     public void testJahr1900IstKeinSchaltjahr() {
-        assertTrue(Schaltjahr.schaltjahrTest(1900));
+        assertFalse(Schaltjahr.schaltjahrTest(1900));
     }
 
     @Test
     public void testJahr1600IstSchaltjahr() {
-        assertFalse(Schaltjahr.schaltjahrTest(1600));
+        assertTrue(Schaltjahr.schaltjahrTest(1600));
     }
 }
