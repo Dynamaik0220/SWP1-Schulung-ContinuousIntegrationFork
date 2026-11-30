@@ -53,3 +53,13 @@ jobs:
       - name: List all files in repository
         run: |
           git ls-files
+
+  job5:
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+    - name: Upload test reports
+      uses: actions/upload-artifact@v4
+      with:
+        name: surefire-reports
+        path: target/surefire-reports/
