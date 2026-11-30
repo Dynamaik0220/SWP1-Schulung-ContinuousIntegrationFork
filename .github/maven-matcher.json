@@ -12,6 +12,16 @@
           "message": 4
         }
       ]
+    },
+    {
+      "owner": "maven-surefire",
+      "severity": "error",
+      "pattern": [
+        {
+          "regexp": "^\\[ERROR\\]\\s+(\\S+\\.\\w+:\\d+\\s.*)$",
+          "message": 1
+        }
+      ]
     }
   ]
 }
